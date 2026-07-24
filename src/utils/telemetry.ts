@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { homedir } from 'node:os';
 import { getToken, loadCloudConfig } from '../cloud/client.js';
 
-const POSTHOG_KEY = 'phc_r8WorjeoCgYPgViRd0WzsQtjutHAB4T1E1Gw5ButjIG';
+const POSTHOG_KEY = 'phc_ydSiy3NjkzFS4exdy25fDjAY66jYVS3sSrcpRDPxSW43';
 const POSTHOG_HOST = 'https://us.i.posthog.com';
 const CONFIG_DIR = join(homedir(), '.screencli');
 const STATE_PATH = join(CONFIG_DIR, 'telemetry.json');
